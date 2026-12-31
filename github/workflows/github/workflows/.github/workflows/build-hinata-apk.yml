@@ -1,4 +1,5 @@
-name: .github/workflows/build-hinata-apk.yml
+name: Build Hinata Ai Apk
+
 on:
   workflow_dispatch:
 
